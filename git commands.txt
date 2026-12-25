@@ -1,0 +1,5 @@
+git commands
+ // user name create pandrathukku
+
+1. git config -- default user.name " " ;
+2.
